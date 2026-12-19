@@ -1,7 +1,16 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "patient.h"
+#ifndef PATIENT_H
+#define PATIENT_H
+#include <mysql.h>     
+#include "bst.h"
+
+int  registerPatient(MYSQL *conn, BSTNode **root);
+
+void loadPatients(MYSQL *conn, BSTNode **root);
+
+#endif
 
 #ifndef PATIENT_TYPE_DEFINED
 typedef struct Patient {
