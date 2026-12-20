@@ -1,11 +1,7 @@
-#ifndef STRUCTURES_H
-#define STRUCTURES_H
-
-typedef struct {
-    int  id;
-    char name[50];
-    int  age;
-    char phone[15];
-} Patient;
-
-#endif
+struct Patient {
+    int id;
+    char name[101];
+    int age;
+    char phone[31];
+    struct Patient *left, *right;
+};
